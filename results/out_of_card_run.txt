@@ -1,0 +1,13 @@
+Split 1: test_cards=252; sklearn AUC=0.7196, MAE=0.0451; torch AUC=0.7362, MAE=0.0436
+Split 2: test_cards=252; sklearn AUC=0.6782, MAE=0.0370; torch AUC=0.7131, MAE=0.0371
+Split 3: test_cards=252; sklearn AUC=0.6769, MAE=0.0359; torch AUC=0.7012, MAE=0.0345
+Split 4: test_cards=252; sklearn AUC=0.6830, MAE=0.0392; torch AUC=0.6871, MAE=0.0394
+Split 5: test_cards=252; sklearn AUC=0.6427, MAE=0.0401; torch AUC=0.6811, MAE=0.0364
+
+Summary across splits (mean, 95% CI):
+sklearn AUC: 0.6801  CI [0.6462, 0.7140]
+sklearn MAE: 0.0394  CI [0.0350, 0.0439]
+torch   AUC: 0.7037  CI [0.6764, 0.7310]
+torch   MAE: 0.0382  CI [0.0339, 0.0426]
+
+Wrote out_of_card_results.json

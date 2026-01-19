@@ -1,0 +1,20 @@
+# config.py.example
+# Copy to src/config.py and fill in your own values.
+
+SERVICE_ACCOUNT_FILE = "PATH/TO/service_account.json"
+SPREADSHEET_NAME = "Pokemon Collection"
+
+# Sheet numbers in the UI are 1 based; gspread worksheet index is 0 based.
+# Sheet 8 => index 7
+SOURCE_SHEET_INDEX = 7
+
+# Sheet 11 => index 10
+OUTPUT_SHEET_INDEX = 10
+
+# Keep only first 10 points.
+MAX_POINTS = 10
+
+# Model uses the last N points to forecast the next step return.
+LOOKBACK = 5
+
+RANDOM_SEED = 42

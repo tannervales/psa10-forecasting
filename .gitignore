@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+psa_env/
+.env
+
+# Mac
+.DS_Store
+
+# Secrets / creds
+src/config.py
+config.py
+*.json
+
+# Results
+results/*.csv
+results/*.pkl
